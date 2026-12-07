@@ -15,6 +15,13 @@ PC release trackers, news sources and communities.
 - [GTA VI Official Website](https://www.rockstargames.com/VI)
 - [Rockstar Newswire](https://www.rockstargames.com/newswire)
 
+## Maps
+
+- [Fully Ticked GTA 6 Map](https://fullyticked.com/map/)
+  - A free map on Rockstar's official Leonida map
+    with collectibles and services; ticks are saved
+    on the player's device with no account.
+
 ## Gaming News
 
 - [PC Gamer](https://www.pcgamer.com/)
