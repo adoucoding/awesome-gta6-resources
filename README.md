@@ -9,6 +9,13 @@ PC release trackers, news sources and communities.
   - A free, independent tracker for GTA 6 PC
     release news, announcements and rumors.
 
+## PC Port Performance Trackers
+
+- [PCPortTracker — Whiplash (DexNom) FPS & status](https://pcporttracker.com/whiplash)
+  - Independent GPU-first tracker with sourced per-GPU FPS results
+    and status for the Whiplash (DexNom) compatibility layer; no
+    game files or downloads are hosted.
+
 ## Official Sources
 
 - [Rockstar Games](https://www.rockstargames.com/)
