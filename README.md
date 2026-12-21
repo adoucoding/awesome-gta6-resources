@@ -21,6 +21,13 @@ PC release trackers, news sources and communities.
 - [IGN](https://www.ign.com/)
 - [GameSpot](https://www.gamespot.com/)
 
+## Maps
+
+- [GTA 6 Map (gta6map.me)](https://gta6map.me)
+  - A free interactive map of Leonida covering
+    all six regions Rockstar has named, from
+    Vice City to Mount Kalaga.
+
 ## Communities
 
 - [GTAForums](https://gtaforums.com/)
